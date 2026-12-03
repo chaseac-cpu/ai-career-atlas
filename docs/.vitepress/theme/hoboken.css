@@ -1,0 +1,270 @@
+/* Hoboken After Dark lives on the portfolio landing page only. */
+.VPHome:has(.hoboken-home) { margin-bottom: 0; }
+
+.hoboken-home {
+  --night: #151516;
+  --light: #f7f1e8;
+  --sand: #f0c49b;
+  --surface: #f7f3eb;
+  --card: #fffcf7;
+  --ink: #262321;
+  --quiet: #57504a;
+  --edge: #d6cec2;
+  --rust: #7c3c22;
+  background: var(--surface);
+  color: var(--ink);
+  line-height: 1.55;
+}
+
+.dark .hoboken-home {
+  --surface: #211f1e;
+  --card: #292624;
+  --ink: #f7f1e8;
+  --quiet: #d1c6bb;
+  --edge: #62574f;
+  --rust: #f0bd97;
+}
+
+.hoboken-wrap {
+  width: min(100%, calc(1160px + 2 * var(--portfolio-gutter)));
+  padding-inline: var(--portfolio-gutter);
+  margin-inline: auto;
+}
+
+.hoboken-home :is(h1, h2, h3) {
+  font-family: var(--atlas-font-display);
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -.05em;
+}
+
+.hoboken-home .hoboken-kicker, .hoboken-hero figcaption {
+  font-family: var(--atlas-font-display);
+  font-size: .75rem;
+  line-height: 1.4;
+  font-weight: 700;
+  letter-spacing: .115em;
+  text-transform: uppercase;
+}
+
+.hoboken-kicker span, .hoboken-hero figcaption span span {
+  margin-inline: .25em;
+  opacity: .8;
+}
+
+.hoboken-hero {
+  color: var(--light);
+  background: radial-gradient(ellipse at 75% 60%, #25201d, transparent 70%), var(--night);
+  border-bottom: 1px solid #382d28;
+}
+
+.hoboken-hero__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.16fr);
+  align-items: center;
+  gap: clamp(28px, 6vw, 90px);
+  padding-block: clamp(40px, 7.7vw, 108px);
+}
+
+.hoboken-hero__copy .hoboken-kicker { color: var(--sand); }
+
+.hoboken-hero h1 {
+  margin-block: 18px 20px;
+  font-size: clamp(4.25rem, 8.8vw, 8rem);
+  line-height: .9;
+  letter-spacing: -.075em;
+}
+
+.hoboken-hero h1 span { display: block; }
+
+.hoboken-hero__pitch {
+  max-width: 31ch;
+  color: #e3d8cd;
+  font-size: clamp(1.0625rem, 2vw, 1.375rem);
+  line-height: 1.52;
+  text-wrap: pretty;
+}
+
+.hoboken-hero .portfolio-actions { margin-top: 26px; }
+
+.hoboken-home .portfolio-button {
+  --vp-c-bg: var(--card);
+  --vp-c-bg-soft: var(--surface);
+  --vp-c-text-1: var(--ink);
+  --portfolio-line: var(--edge);
+  --atlas-orange: #edbe97;
+  --atlas-ink: #231914;
+  gap: 10px;
+  padding-inline: 16px;
+}
+
+.hoboken-home .portfolio-button.portfolio-button--primary:hover {
+  border-color: #ffd2ad;
+  background: #ffd2ad;
+}
+
+.hoboken-hero .portfolio-button:not(.portfolio-button--primary) {
+  background: transparent;
+  border-color: #8c7c71;
+  color: var(--light);
+}
+
+.hoboken-hero .portfolio-button:not(.portfolio-button--primary):hover { background: #36302d; }
+
+.Layout .hoboken-home a:focus-visible, .Layout .hoboken-home [tabindex]:focus-visible {
+  outline-color: var(--rust);
+}
+
+.Layout .hoboken-home .hoboken-hero .portfolio-button:focus-visible {
+  outline: 2px solid #ffd1ad;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px var(--night), 0 0 0 5px #ffd1ad;
+}
+
+.hoboken-hero__art {
+  position: relative;
+  margin: 0;
+  padding: clamp(6px, 1vw, 12px);
+  border: 1px solid #6b5444;
+  background: #1a1817;
+}
+
+.hoboken-hero__art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  aspect-ratio: 3 / 2;
+}
+
+.hoboken-hero__art::after {
+  content: "";
+  position: absolute;
+  inset: clamp(6px, 1vw, 12px) clamp(6px, 1vw, 12px) 35px;
+  pointer-events: none;
+  opacity: .23;
+  background: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.84' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23grain)' opacity='.32'/%3E%3C/svg%3E");
+  background-size: 160px;
+}
+
+.hoboken-hero figcaption {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 3px 10px;
+  padding: 9px 2px 0;
+  color: #e3c5ab;
+  font-size: .6875rem;
+}
+
+.hoboken-work { padding-block: clamp(42px, 6.5vw, 86px) 28px; }
+.hoboken-work .hoboken-kicker { color: var(--rust); margin-bottom: 8px; }
+
+.hoboken-work__heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+  margin-bottom: clamp(20px, 3vw, 36px);
+}
+
+.hoboken-work h2 { font-size: clamp(2.15rem, 4.7vw, 4.375rem); }
+.hoboken-work h2[id] { scroll-margin-top: calc(var(--vp-nav-height, 64px) + 16px); }
+.hoboken-work__heading > p { max-width: 36ch; color: var(--quiet); }
+
+.hoboken-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(16px, 3vw, 36px);
+}
+
+.hoboken-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border: 1px solid var(--edge);
+  background: var(--card);
+}
+
+.hoboken-card picture { display: block; }
+
+.hoboken-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 8 / 5;
+  object-fit: cover;
+  border-bottom: 1px solid var(--edge);
+}
+
+.hoboken-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  padding: clamp(16px, 2.7vw, 32px);
+}
+
+.hoboken-card h3 { font-size: clamp(1.55rem, 3vw, 2.35rem); }
+.hoboken-card h3 + p { margin-top: 12px; }
+.hoboken-card__role { margin: 12px 0 18px; color: var(--quiet); font-size: .875rem; }
+
+.hoboken-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20px;
+  margin-top: auto;
+  border-top: 1px solid var(--edge);
+  padding-top: 4px;
+}
+
+.hoboken-card__actions a, .hoboken-credit a {
+  color: var(--rust);
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+
+.hoboken-card__actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  font-size: .875rem;
+  font-weight: 700;
+}
+
+.hoboken-card__actions a:hover, .hoboken-credit a:hover { color: var(--ink); }
+
+.hoboken-outro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 18px 32px;
+  margin-top: clamp(38px, 7vw, 82px);
+  padding-block: clamp(24px, 4vw, 48px);
+  border-block: 1px solid var(--edge);
+}
+
+.hoboken-outro h2 { font-size: clamp(1.7rem, 3.1vw, 2.5rem); }
+.hoboken-outro h2 + p { max-width: 62ch; color: var(--quiet); margin-top: 12px; }
+.hoboken-credit { margin-top: 22px; color: var(--quiet); font-size: .8125rem; }
+.hoboken-credit a { display: inline-flex; align-items: center; min-height: 44px; }
+
+@media (max-width: 760px) {
+  .hoboken-hero__layout, .hoboken-grid { grid-template-columns: minmax(0, 1fr); }
+  .hoboken-hero__layout { padding-block: 32px 24px; gap: 26px; }
+  .hoboken-hero h1 { font-size: clamp(2.875rem, 12.5vw, 5.75rem); margin-block: 14px 12px; }
+  .hoboken-hero h1 span { display: inline; }
+  .hoboken-hero .portfolio-actions { margin-top: 18px; }
+  .hoboken-hero__art img { aspect-ratio: 16 / 9; object-position: center 57%; }
+}
+
+@media (max-width: 640px) {
+  .hoboken-card picture img { object-position: center 37%; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hoboken-home a { transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease; }
+}
