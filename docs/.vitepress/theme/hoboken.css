@@ -5,24 +5,25 @@
   --night: #151516;
   --light: #f7f1e8;
   --sand: #f0c49b;
-  --surface: #f7f3eb;
-  --card: #fffcf7;
-  --ink: #262321;
-  --quiet: #57504a;
-  --edge: #d6cec2;
-  --rust: #7c3c22;
-  background: var(--surface);
+  --surface: #211f1e;
+  --card: #282423;
+  --ink: #f7f1e8;
+  --quiet: #d8cec3;
+  --edge: #76665c;
+  --rust: #f0bd97;
+  position: relative;
+  isolation: isolate;
+  background: var(--night);
   color: var(--ink);
   line-height: 1.55;
 }
 
-.dark .hoboken-home {
-  --surface: #211f1e;
-  --card: #292624;
-  --ink: #f7f1e8;
-  --quiet: #d1c6bb;
-  --edge: #62574f;
-  --rust: #f0bd97;
+/* Keep the home footer in the same palette without changing other pages. */
+.Layout:has(.hoboken-home) .atlas-portfolio-footer {
+  --vp-c-brand-1: #f0bd97;
+  background: #151516;
+  color: #d8cec3;
+  border-top-color: #50433d;
 }
 
 .hoboken-wrap {
@@ -52,38 +53,41 @@
   opacity: .8;
 }
 
-.hoboken-hero {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  color: var(--light);
-  background: var(--night);
-  border-bottom: 1px solid #382d28;
+.hoboken-scene {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
 }
 
-.hoboken-hero__backdrop {
-  position: absolute;
-  z-index: -2;
-  inset: 0;
+/* One viewport-sized photo continues behind the work and contact sections. */
+.hoboken-scene__view {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+}
+
+.hoboken-scene__image {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 46%;
+  object-position: center 47%;
   opacity: .46;
-  pointer-events: none;
 }
 
-/* Keep the left edge dark for readable text and blend the photo into the hero edges. */
-.hoboken-hero::before {
+.hoboken-scene__view::after {
   content: "";
   position: absolute;
-  z-index: -1;
   inset: 0;
   background:
-    linear-gradient(90deg, #151516 0%, rgba(21, 21, 22, .97) 22%, rgba(21, 21, 22, .83) 42%, rgba(21, 21, 22, .27) 71%, rgba(21, 21, 22, .14)),
-    linear-gradient(0deg, #151516 0%, rgba(21, 21, 22, .25) 25%, transparent 62%, rgba(21, 21, 22, .4) 100%);
+    linear-gradient(90deg, rgba(21, 21, 22, .9), rgba(21, 21, 22, .55) 47%, rgba(21, 21, 22, .38)),
+    linear-gradient(0deg, rgba(21, 21, 22, .72), transparent 47%, rgba(21, 21, 22, .24));
 }
+
+.hoboken-hero { color: var(--light); }
 
 .hoboken-hero__layout {
   display: flex;
@@ -249,15 +253,11 @@
   .hoboken-hero__layout {
     align-items: start;
     min-height: 440px;
-    padding-block: 42px 150px;
+    padding-block: 42px 140px;
   }
-  .hoboken-hero__backdrop {
-    inset-block-start: auto;
-    height: 78%;
-    object-position: 56% 40%;
-  }
-  .hoboken-hero::before {
-    background: linear-gradient(180deg, #151516 0%, rgba(21, 21, 22, .94) 32%, rgba(21, 21, 22, .65) 54%, rgba(21, 21, 22, .18) 77%, #151516 100%);
+  .hoboken-scene__image { object-position: 56% center; }
+  .hoboken-scene__view::after {
+    background: linear-gradient(180deg, rgba(21, 21, 22, .72), rgba(21, 21, 22, .48) 45%, rgba(21, 21, 22, .34) 66%, rgba(21, 21, 22, .67));
   }
   .hoboken-hero h1 { font-size: clamp(2.875rem, 12.5vw, 5.75rem); margin-block: 14px 12px; }
   .hoboken-hero h1 span { display: inline; }

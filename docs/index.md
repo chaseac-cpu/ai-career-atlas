@@ -19,8 +19,12 @@ const media = (file: string) => withBase('/project-media/' + file)
 </script>
 
 <main class="portfolio-home hoboken-home">
+  <div class="hoboken-scene" aria-hidden="true">
+    <div class="hoboken-scene__view">
+      <img class="hoboken-scene__image" :src="media('hoboken-skyline.webp')" :srcset="media('hoboken-skyline-640.webp') + ' 640w, ' + media('hoboken-skyline.webp') + ' 1280w'" sizes="100vw" width="1280" height="853" alt="" fetchpriority="high" decoding="async" />
+    </div>
+  </div>
   <header class="hoboken-hero">
-    <img class="hoboken-hero__backdrop" :src="media('hoboken-skyline.webp')" :srcset="media('hoboken-skyline-640.webp') + ' 640w, ' + media('hoboken-skyline.webp') + ' 1280w'" sizes="100vw" width="1280" height="853" alt="" fetchpriority="high" decoding="async" />
     <div class="hoboken-wrap hoboken-hero__layout">
       <div class="hoboken-hero__copy">
         <p class="hoboken-kicker">Business information systems <span aria-hidden="true">/</span> NJIT</p>
