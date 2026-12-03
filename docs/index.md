@@ -2,62 +2,67 @@
 layout: home
 hero:
   name: Chase Carty
-  text: I build clear, testable digital experiences.
-  tagline: I’m curious about how systems work, where frontend meets AI, and how thoughtful evidence turns ideas into useful decisions.
-  image:
-    src: /portrait-placeholder.svg
-    alt: Chase Carty portfolio monogram
+  text: I make digital systems clear, usable, and testable.
+  tagline: I work across frontend implementation, applied-AI research, visual decisions, and evidence-led communication.
   actions:
     - theme: brand
-      text: Explore my work
+      text: View selected work
       link: /work
     - theme: alt
-      text: Meet Chase
+      text: About Chase
       link: /about
 features:
-  - icon: 🧱
-    title: Design meets engineering
-    details: Reusable components, clear visual hierarchy, responsive layouts, and interfaces that explain changing state.
+  - icon: 01
+    title: Frontend & state
+    details: Responsive interfaces, reusable components, changing state, persistence, and recoverable interactions.
     link: /work
-  - icon: 🧪
-    title: Evidence before assumptions
-    details: Human-observed behavior, real-browser checks, server tests, and honest reporting of what a result actually proves.
+  - icon: 02
+    title: Evidence & testing
+    details: User stories, server checks, browser journeys, keyboard and phone reviews, and honest limitations.
     link: /portfolio
-  - icon: 🌱
-    title: Growing backend depth
-    details: APIs, databases, validation, security boundaries, failure recovery, and operational logging are my next focus.
+  - icon: 03
+    title: Current growth
+    details: Deepening API, database, validation, security, and failure-recovery practice.
     link: /about
 ---
 
 <div class="portfolio-intro">
 
-## Selected project
+## Selected project · 01
 
-### Deep White Brand Studio
+### Brand Studio
 
-A branded A/B storefront for a fictional white T-shirt, with reusable components, editable shopping state, simulated checkout, modal interactions, reloadable demo history, and both local and static-deployment storage paths.
+A branded A/B storefront for a fictional plain T-shirt. The project demonstrates component reuse, changing shopper state, modal interactions, persistent demo orders, responsive layouts, and observable implementation checks.
 
 <div class="portfolio-actions">
-  <a class="vp-button vp-button-brand" href="https://chaseac-cpu.github.io/is117-brand-studio-cc/build.html#build-ab">Try the live project</a>
-  <a class="vp-button" href="https://github.com/chaseac-cpu/is117-brand-studio-cc">View source &amp; tests</a>
-  <a class="vp-button" href="/work">Read the case study</a>
+  <a class="vp-button vp-button-brand" href="https://chaseac-cpu.github.io/is117-brand-studio-cc/build.html#build-ab">Try both versions</a>
+  <a class="vp-button" href="/work">Read case study</a>
+  <a class="vp-button" href="https://github.com/chaseac-cpu/is117-brand-studio-cc">View source</a>
 </div>
 
 </div>
+
+## Selected work
+
+| Project | Main contribution | Evidence |
+| --- | --- | --- |
+| [Brand Studio](https://chaseac-cpu.github.io/is117-brand-studio-cc/) | Frontend, state, A/B layouts, persistence | 9 server tests and 25 Chromium cases in the project record |
+| [AI Career Atlas](https://chaseac-cpu.github.io/ai-career-atlas/opportunities/) | Career research and source distinctions | 22 documented examples across 18 employers |
 
 <div class="portfolio-principles">
 
 ## How I work
 
-- **Make the problem concrete.** Turn a broad idea into a reader, goal, story, and observable check.
-- **Keep evidence visible.** Separate implementation, automated findings, AI assistance, and human observations.
-- **Protect the user.** Avoid real payment, unnecessary personal data, unsupported product claims, or false urgency.
-- **Build for understanding.** A polished result should also be readable, usable, responsive, and explainable.
+1. **Frame the problem.** Identify the reader, goal, constraint, and assumptions.
+2. **Compare options.** Keep alternatives connected to evidence and a clear tradeoff.
+3. **Build visibly.** Reuse components and preserve one coherent visual system.
+4. **Test behavior.** Check normal, invalid, keyboard, narrow-screen, and recovery paths.
+5. **Report honestly.** Separate observed results from hypotheses and future work.
 
 </div>
 
-## Let’s connect
+## Next direction
 
-I’m continuing to develop toward applied AI engineering and broader software engineering work. My next step is deeper backend practice, especially APIs, databases, validation, security, and failure recovery.
+I am developing stronger backend depth alongside frontend and applied-AI practice. My immediate focus is APIs, databases, validation, security boundaries, failure recovery, and operational logging.
 
-[View LinkedIn](https://www.linkedin.com/in/chase-carty-2b6bb7306/) · [View GitHub](https://github.com/chaseac-cpu) · [Read about me](/about)
+[LinkedIn](https://www.linkedin.com/in/chase-carty-2b6bb7306/) · [GitHub](https://github.com/chaseac-cpu) · [About Chase](/about)
