@@ -1,18 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700;800;900&display=swap');
+
 :root {
-  --vp-c-brand-1: #155d3c;
-  --vp-c-brand-2: #1d754c;
-  --vp-c-brand-3: #10462e;
-  --vp-c-brand-soft: #dceadf;
-  --vp-c-bg: #f7f5ee;
-  --vp-c-bg-soft: #ece9df;
+  --vp-c-brand-1: #ed7a2d;
+  --vp-c-brand-2: #c95f1d;
+  --vp-c-brand-3: #155d3c;
+  --vp-c-brand-soft: #f4d8c3;
+  --vp-c-bg: #fffdf7;
+  --vp-c-bg-soft: #f1eee5;
   --vp-c-text-1: #181916;
-  --vp-c-text-2: #5d6258;
+  --vp-c-text-2: #55584f;
   --vp-home-hero-name-color: #181916;
   --vp-home-hero-name-background: none;
 }
 
 body {
-  font-family: "Arial Black", Inter, "Segoe UI", Arial, sans-serif;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
 }
 
 .VPNav {
@@ -57,6 +59,7 @@ body {
   font-weight: 900;
   letter-spacing: -.075em;
   text-wrap: balance;
+  text-transform: uppercase;
 }
 
 .VPHero .tagline {
@@ -115,14 +118,14 @@ body {
 .work-hero {
   margin: 36px 0 0;
   border: 1px solid #181916;
-  background: #155d3c;
-  color: #fffdf7;
+  background: #ed7a2d;
+  color: #181916;
 }
 
 .work-hero__label {
   padding: 12px 18px;
-  border-bottom: 1px solid #fffdf7;
-  color: #f48b38;
+  border-bottom: 1px solid #181916;
+  color: #181916;
   font-family: Inter, "Segoe UI", Arial, sans-serif;
   font-size: 12px;
   font-weight: 900;
@@ -137,19 +140,19 @@ body {
 
 .work-hero__copy {
   padding: 38px;
-  border-right: 1px solid #fffdf7;
+  border-right: 1px solid #181916;
 }
 
 .work-hero__copy h2 {
   margin: 0 0 10px;
-  color: #fffdf7;
+  color: #181916;
   font-size: 54px;
   line-height: .95;
 }
 
 .work-hero__copy p,
 .work-hero__copy strong {
-  color: #fffdf7;
+  color: #181916;
 }
 
 .work-hero__actions {
@@ -164,10 +167,10 @@ body {
   min-height: 44px;
   align-items: center;
   padding: 0 14px;
-  border: 1px solid #fffdf7;
+  border: 1px solid #181916;
   border-radius: 2px;
-  color: #fffdf7;
-  background: transparent;
+  color: #181916;
+  background: #fffdf7;
   font-family: Inter, "Segoe UI", Arial, sans-serif;
   font-size: 13px;
   font-weight: 900;
@@ -176,9 +179,9 @@ body {
 }
 
 .work-button--orange {
-  border-color: #f48b38;
-  background: #f48b38;
-  color: #181916;
+  border-color: #181916;
+  background: #155d3c;
+  color: #fffdf7;
 }
 
 .work-hero__preview {
@@ -192,7 +195,7 @@ body {
   overflow: hidden;
   border: 1px solid #181916;
   background: #fff;
-  box-shadow: 18px 18px 0 #f48b38;
+  box-shadow: 18px 18px 0 #155d3c;
 }
 
 .browser-frame__bar {
