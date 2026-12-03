@@ -1,8 +1,8 @@
-# AI Career Atlas
+# Chase Carty Portfolio and AI Career Atlas
 
 A VitePress research site about emerging AI careers: Forward Deployed Engineer, Applied AI Engineer, architecture, evaluation, ML, security, product, and agent engineering.
 
-**Website: [AI Career Atlas on GitHub Pages](https://chaseac-cpu.github.io/ai-career-atlas/)**
+**Live sites: [Portfolio](https://chaseac-cpu.github.io/ai-career-atlas/) · [AI Career Atlas](https://chaseac-cpu.github.io/ai-career-atlas/atlas/)**
 
 [GitHub repository](https://github.com/chaseac-cpu/ai-career-atlas)
 
@@ -26,10 +26,14 @@ Node.js 22 or newer and npm required.
 
 ```sh
 npm ci
-npm run docs:dev
+npm run dev
 ```
 
-Build and preview:
+Open the local address printed in the terminal (usually `http://localhost:5173/ai-career-atlas/`). Edit and save a page, theme stylesheet, or public asset to see the update without refreshing manually. Keep the terminal running; press Ctrl+C to stop. In VS Code, you can also run **Tasks: Run Task → Portfolio: Live reload**. `npm run docs:dev` is still an alias.
+
+Live reload is local only. The public portfolio continues to update through GitHub Pages after a push. The portfolio-only dev server sends Atlas links to the published project.
+
+To preview both sites locally after a full build:
 
 ```sh
 npm run docs:build
@@ -38,7 +42,7 @@ npm run docs:preview
 
 ## Deployment
 
-Pushes to main run `.github/workflows/deploy.yml`, build the site, and deploy `docs/.vitepress/dist` to GitHub Pages. Settings → Pages must use **GitHub Actions** as the source. The base path is `/ai-career-atlas/` in `docs/.vitepress/config.mts`; update it and the links if renaming the repository.
+Pushes to main run `.github/workflows/deploy.yml`, build both sites, and deploy `docs/.vitepress/dist` to GitHub Pages. Settings → Pages must use **GitHub Actions** as the source. The base path is `/ai-career-atlas/` in `docs/.vitepress/config.mts`; update it and the links if renaming the repository.
 
 ## Contribute
 

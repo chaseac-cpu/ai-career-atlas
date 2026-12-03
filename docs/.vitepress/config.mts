@@ -1,4 +1,5 @@
 import { defineConfig } from 'vitepress'
+import { portfolioDev } from './portfolio-dev.mts'
 const atlasPages = ["job-research.md", "landscape.md", "learning-path.md", "portfolio.md", "sources.md", "opportunities/**", "roles/**"]
 const portfolioPages = new Set([
   'index.md', 'work.md', 'career-atlas.md', 'about.md', 'resume.md', 'contact.md'
@@ -10,6 +11,7 @@ export default defineConfig({
   "base": "/ai-career-atlas/",
   "lastUpdated": true,
   srcExclude: atlasPages,
+  vite: { plugins: [portfolioDev()] },
   transformPageData(page) {
     if (!portfolioPages.has(page.relativePath)) return
     Object.assign(page.frontmatter, {
