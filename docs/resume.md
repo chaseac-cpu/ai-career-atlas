@@ -1,50 +1,54 @@
+---
+description: Chase Carty’s resume for UI/UX and frontend internship opportunities.
+---
+
 # Resume
 
-## Chase Carty
+<p class="portfolio-lede"><strong>Chase Carty</strong> · UI/UX and frontend internship candidate</p>
 
-Frontend and applied-AI project developer interested in clear interfaces, trustworthy software behavior, and evidence-led communication.
+Business and Information Systems student interested in designing and building responsive interfaces, testing user flows, and documenting the decisions behind them.
 
-## Core strengths
-
-- Responsive HTML, CSS, and JavaScript
-- Component and changing-state interfaces
-- User stories and observable acceptance checks
-- Playwright and browser behavior review
-- Server and database testing fundamentals
-- Research synthesis and source distinctions
-- Honest documentation of limitations and AI assistance
-
-## Selected project
-
-### Deep White Brand Studio
-
-A branded A/B storefront that combines reusable components, state management, modal interactions, demo persistence, responsive layouts, and automated verification.
-
-- Built and reviewed two distinct shopping layouts.
-- Implemented editable bag and simulated checkout behavior.
-- Added local SQLite and browser-storage modes with explicit boundaries.
-- Reviewed desktop and 390 px layouts and keyboard/dialog behavior.
-- Documented tests, evidence, remaining human observations, and unsupported claims.
-
-<a href="https://chaseac-cpu.github.io/is117-brand-studio-cc/" target="_self">Live project</a> · [Source repository](https://github.com/chaseac-cpu/is117-brand-studio-cc)
-
-## Development interests
-
-- APIs and backend data models
-- Database validation and failure recovery
-- Security boundaries and private-data protection
-- AI application evaluation and refusal behavior
-- Reusable interface systems
-- Human-centered usability and communication
+<div class="portfolio-actions">
+  <a class="portfolio-button portfolio-button--primary" href="./Chase-Carty-Resume.pdf" download>Download Resume (PDF)</a>
+  <a class="portfolio-button" href="https://www.linkedin.com/in/chase-carty-2b6bb7306/">Connect on LinkedIn</a>
+  <a class="portfolio-button" href="https://github.com/chaseac-cpu">See GitHub</a>
+</div>
 
 ## Education
 
-Add your school, degree or program, expected graduation, and relevant coursework here. Keep private personal details in Canvas or leave this section limited until final review.
+**New Jersey Institute of Technology**
+
+B.S. Business and Information Systems · Expected May 2028
+
+**Middlesex College**
+
+A.S. Business Administration · May 2026
+
+## Selected projects
+
+### Deep White Brand Studio
+
+- Built a responsive A/B storefront prototype with an editable bag, simulated checkout, and reusable interface components.
+- Reviewed keyboard and mobile interactions and documented demo behavior and limitations.
+
+[Read the case study](./work.md#deep-white-brand-studio) · <a href="https://chaseac-cpu.github.io/is117-brand-studio-cc/" target="_self">Open the live storefront</a>
+
+### AI Career Atlas
+
+- Organized dated AI job examples by career stage with a searchable, filterable interface.
+
+[Read the case study](./career-atlas.md) · [Open the research tool](./opportunities/)
 
 ## Experience
 
-Add verified professional, internship, research, or work experience here. Do not list class projects as professional work experience.
+**Carvana · Logistics Associate** | May 2026 to August 2026
 
-## Contact
+- Maintained vehicle inventory as part of logistics operations.
 
-[LinkedIn](https://www.linkedin.com/in/chase-carty-2b6bb7306/) · [GitHub](https://github.com/chaseac-cpu)
+**The Home Depot · Plumbing Associate** | March 2022 to December 2025
+
+- Helped customers in the plumbing department choose products for their projects.
+
+## Skills
+
+HTML, CSS, JavaScript, responsive UI, Playwright, GitHub, Python, Excel, and Microsoft Office.

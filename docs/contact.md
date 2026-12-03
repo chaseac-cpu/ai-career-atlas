@@ -1,14 +1,16 @@
+---
+description: Get in touch with Chase Carty about UI/UX and frontend internship opportunities.
+---
+
 # Contact
 
-## Let’s talk
+<p class="portfolio-lede">I’m open to UI/UX and frontend internships.</p>
 
-I’m interested in project, software, frontend, applied-AI, and team opportunities where clear implementation and honest evidence matter.
+If you’re hiring, message me about the role or ask for a walkthrough of Deep White. I can show the two shopping flows, what I worked on, and how I checked the interactions.
 
-- [Connect on LinkedIn](https://www.linkedin.com/in/chase-carty-2b6bb7306/)
-- [Explore work on GitHub](https://github.com/chaseac-cpu)
+<div class="portfolio-actions">
+  <a class="portfolio-button portfolio-button--primary" href="https://www.linkedin.com/in/chase-carty-2b6bb7306/">Message me on LinkedIn</a>
+  <a class="portfolio-button" href="./resume.html">View Resume</a>
+</div>
 
-## What to review first
-
-- <a href="https://chaseac-cpu.github.io/is117-brand-studio-cc/build.html#build-ab" target="_self">Deep White Brand Studio</a>
-- [Brand Studio source and tests](https://github.com/chaseac-cpu/is117-brand-studio-cc)
-- [Portfolio work and implementation plan](./work.md)
+<p class="portfolio-note">For code and project evidence, see my <a href="https://github.com/chaseac-cpu">GitHub profile</a> or <a href="./work.html">selected work</a>.</p>

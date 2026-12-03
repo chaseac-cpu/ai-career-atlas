@@ -1,34 +1,21 @@
-# About Chase Carty
+---
+description: Meet Chase Carty, a UI/UX and frontend internship candidate building responsive, testable interfaces.
+---
 
-I’m curious about how systems work—and I build clear, testable digital experiences.
+# About Chase
 
-I’m especially interested in the point where visual design, frontend development, AI behavior, and product communication meet. I like being able to trace a decision from its evidence to the interface a person actually uses.
+<p class="portfolio-lede">I’m a Business and Information Systems student at NJIT looking for UI/UX and frontend internships. I design and build responsive interfaces you can try.</p>
 
-## What I bring to a project
+I like projects where I can follow a decision from the first sketch into the interface and test what happens when someone uses it. That usually means asking a practical question: can a person tell what to do next, change their mind, and recover if something goes wrong?
 
-- **Clear visual hierarchy:** I use typography, spacing, and reusable components to make complex work easier to understand.
-- **Working frontend state:** I have practiced size selection, editable quantities, bags, modal dialogs, confirmation screens, and reload persistence.
-- **Evidence-led communication:** I distinguish observed requirements from editorial recommendations and product claims from actual results.
-- **Careful verification:** I use server tests, real-browser Playwright checks, responsive reviews, and honest reporting of automated versus human observations.
+## Two projects that show how I work
 
-## What I’m developing next
+- **[Deep White Brand Studio](./work.md#deep-white-brand-studio):** I worked on a fictional storefront with two ways to shop. One gives people an editable bag; the other takes them directly to order review. That tradeoff shaped where shoppers could check or change their choices.
+- **[AI Career Atlas](./career-atlas.md):** I organized AI job examples around career stage and employer evidence so students can compare actual responsibilities before committing to a role or learning path.
 
-Backend depth is my next major growth area. I want stronger experience with APIs, databases, validation, security boundaries, failure recovery, and operational logging.
+I’m drawn to the point where design and frontend meet: clear page hierarchy, usable interaction states, and honest evidence about what works. Applied AI is a secondary interest, especially when people need an interface they can understand and evaluate.
 
-I do not present class projects as professional engineering experience. The work below is evidence of practice, not a claim of industry-level expertise or conversion results.
-
-## Selected work
-
-- <a href="https://chaseac-cpu.github.io/is117-brand-studio-cc/" target="_self">Deep White Brand Studio</a> — a branded storefront with A/B layouts, reusable components, simulated checkout, persistence, and browser verification.
-- [Brand Studio repository](https://github.com/chaseac-cpu/is117-brand-studio-cc) — source code, tests, implementation decisions, evidence, and limitations.
-- [AI Career Atlas](./) — career research, role guides, employer-source distinctions, and a portfolio planning record.
-- [Career Atlas repository](https://github.com/chaseac-cpu/ai-career-atlas) — source for the research site and documentation.
-
-## Career direction
-
-My current interests point toward Applied AI Engineer or AI Engineer work that combines software engineering, user experience, evaluation, and clear technical communication. I am still deciding the exact role and want to keep comparing responsibilities and evidence rather than selecting a title from the name alone.
-
-## Contact
-
-- [LinkedIn](https://www.linkedin.com/in/chase-carty-2b6bb7306/)
-- [GitHub](https://github.com/chaseac-cpu)
+<div class="portfolio-actions">
+  <a class="portfolio-button portfolio-button--primary" href="./work.html">See my work</a>
+  <a class="portfolio-button" href="./resume.html">View Resume</a>
+</div>

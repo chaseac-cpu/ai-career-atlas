@@ -3,6 +3,7 @@ outline: [2, 3]
 ---
 
 <script setup>
+import { withBase } from 'vitepress'
 import JobFinder from '../.vitepress/theme/JobFinder.vue'
 </script>
 
@@ -12,12 +13,28 @@ import JobFinder from '../.vitepress/theme/JobFinder.vue'
 
 ## Start with your career stage
 
-| Stage | Examples | What to check first |
-| --- | --- | --- |
-| [Internships & co-ops](./internships.md) | 7 | Enrollment, degree level, dates, return to school |
-| [Entry level & early career](./entry-level.md) | 7 | Graduation window, prior internship, conditional experience |
-| [Mid level](./mid-level.md) | 4 | Production delivery and scope of ownership |
-| [Senior & staff](./senior.md) | 4 | Total experience, architecture, organizational impact |
+<ul class="career-stage-grid" aria-label="Career stage guides">
+  <li>
+    <a :href="withBase('/opportunities/internships.html')">Internships &amp; co-ops</a>
+    <span class="stage-count">7 examples</span>
+    <p>Check enrollment, degree level, dates, and return-to-school rules.</p>
+  </li>
+  <li>
+    <a :href="withBase('/opportunities/entry-level.html')">Entry level &amp; early career</a>
+    <span class="stage-count">7 examples</span>
+    <p>Check graduation window, prior internship, and conditional experience.</p>
+  </li>
+  <li>
+    <a :href="withBase('/opportunities/mid-level.html')">Mid level</a>
+    <span class="stage-count">4 examples</span>
+    <p>Check production delivery and scope of ownership.</p>
+  </li>
+  <li>
+    <a :href="withBase('/opportunities/senior.html')">Senior &amp; staff</a>
+    <span class="stage-count">4 examples</span>
+    <p>Check total experience, architecture, and organizational impact.</p>
+  </li>
+</ul>
 
 ::: tip Students, graduates, and career changers
 Start with the [beginner hub](./getting-started.md). The junior label is not a promise of zero-experience eligibility. Check the level evidence on each example.

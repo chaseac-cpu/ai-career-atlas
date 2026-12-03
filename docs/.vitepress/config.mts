@@ -1,11 +1,29 @@
 import { defineConfig } from 'vitepress'
+const portfolioPages = new Set([
+  'index.md', 'work.md', 'career-atlas.md', 'about.md', 'resume.md', 'contact.md'
+])
+
 export default defineConfig({
   "title": "Chase Carty | Portfolio",
   "description": "Chase Carty's frontend, applied-AI, and digital project portfolio.",
   "base": "/ai-career-atlas/",
   "lastUpdated": true,
+  transformPageData(page) {
+    if (!portfolioPages.has(page.relativePath)) return
+    Object.assign(page.frontmatter, {
+      pageClass: [page.frontmatter.pageClass, 'portfolio-shell'].filter(Boolean).join(' '),
+      sidebar: false,
+      aside: false,
+      outline: false,
+      editLink: false,
+      lastUpdated: false,
+      prev: false,
+      next: false
+    })
+    delete page.lastUpdated
+  },
   "themeConfig": {
-    "logo": "/compass.svg",
+    "siteTitle": "Chase Carty",
     "nav": [
       { "text": "Home", "link": "/" },
       { "text": "Work", "link": "/work" },
@@ -49,10 +67,6 @@ export default defineConfig({
     ],
     "editLink": {
       "pattern": "https://github.com/chaseac-cpu/ai-career-atlas/edit/main/docs/:path"
-    },
-    "footer": {
-      "message": "Independent research. Titles vary; read the responsibilities.",
-      "copyright": "Research reviewed November 5, 2026."
     }
   }
 })

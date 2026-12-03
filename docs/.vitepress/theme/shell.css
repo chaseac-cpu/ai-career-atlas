@@ -1,0 +1,172 @@
+/* Keep the personal lockup brief and reserve space for mobile navigation. */
+.VPNavBarTitle .title {
+  font-family: var(--atlas-font-display, Inter, sans-serif);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  letter-spacing: -.035em;
+  text-transform: none;
+}
+
+@media (max-width: 767px) {
+  .VPNavBar > .wrapper {
+    padding-inline: 16px 8px;
+  }
+
+  .VPNavBar > .wrapper > .container > .title {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .VPNavBar > .wrapper > .container > .content {
+    flex: 0 0 auto;
+  }
+
+  .VPNavBar .content-body {
+    column-gap: 4px;
+  }
+
+  .VPNavBar .DocSearch-Button,
+  .VPNavBar .VPNavBarHamburger {
+    flex: 0 0 48px;
+    inline-size: 48px;
+    min-block-size: 44px;
+  }
+}
+
+/* These pages use the portfolio shell, not the documentation chrome. */
+.portfolio-shell .VPLocalNav {
+  display: none;
+}
+
+.portfolio-shell .VPDoc {
+  padding-bottom: clamp(48px, 7vw, 96px);
+}
+
+.atlas-shared-footer {
+  width: 100%;
+  border-top: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-2);
+  font-size: .9375rem;
+}
+
+.atlas-footer-inner {
+  width: min(calc(100% - 48px), 1152px);
+  margin-inline: auto;
+  padding-block: 16px;
+}
+
+.atlas-portfolio-footer .atlas-footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 32px;
+  flex-wrap: wrap;
+}
+
+.atlas-portfolio-footer p {
+  font-weight: 600;
+}
+
+.atlas-portfolio-footer p span {
+  padding-inline: 4px;
+}
+
+.atlas-portfolio-footer nav {
+  display: flex;
+  gap: 16px;
+}
+
+.atlas-shared-footer a {
+  color: var(--vp-c-brand-1);
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+
+.atlas-portfolio-footer nav a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+}
+
+.atlas-research-footer .atlas-footer-inner {
+  text-align: center;
+  line-height: 1.5;
+  padding-block: 24px;
+}
+
+@media (min-width: 960px) {
+  .VPContent.has-sidebar ~ .atlas-research-footer {
+    padding-inline-start: var(--vp-sidebar-width);
+  }
+}
+
+@media (min-width: 1440px) {
+  .VPContent.has-sidebar ~ .atlas-research-footer {
+    padding-inline: calc((100vw - var(--vp-layout-max-width)) / 2 + var(--vp-sidebar-width))
+      calc((100vw - var(--vp-layout-max-width)) / 2);
+  }
+}
+
+.vp-doc .career-stage-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding: 0;
+  margin-block: 20px 24px;
+  gap: 12px;
+  list-style: none;
+}
+
+.vp-doc .career-stage-grid > li {
+  display: grid;
+  align-content: start;
+  border: 1px solid var(--vp-c-divider);
+  padding: 12px 16px;
+  margin: 0;
+  background: var(--vp-c-bg-soft);
+}
+
+.vp-doc .career-stage-grid a {
+  display: flex;
+  align-items: center;
+  min-block-size: 44px;
+  font-weight: 700;
+}
+
+.vp-doc .career-stage-grid p {
+  margin: 4px 0 0;
+  line-height: 1.5;
+}
+
+.vp-doc .career-stage-grid .stage-count {
+  color: var(--vp-c-text-2);
+  font-size: .875rem;
+}
+
+@media (max-width: 600px) {
+  .vp-doc .career-stage-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* A high-contrast ring works on both the dark and light shell. */
+.Layout :is(a, button, input, select, [tabindex]):focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 3px;
+}
+
+.Layout .VPNav :is(a, button):focus-visible {
+  outline-offset: -3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .Layout,
+  .Layout *,
+  .Layout *::before,
+  .Layout *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

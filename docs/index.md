@@ -1,114 +1,119 @@
 ---
 layout: home
-hero:
-  name: Chase Carty
-  text: UI/UX designer & frontend builder
-  tagline: I turn product questions into clear interfaces, testable interactions, and documented decisions.
-  actions:
-    - theme: brand
-      text: Explore selected work
-      link: /work
-    - theme: alt
-      text: View Resume
-      link: /resume
-features:
-  - icon: 01
-    title: Interface design
-    details: Responsive layouts, visual hierarchy, reusable components, and coherent design systems.
-  - icon: 02
-    title: Interaction design
-    details: Shopper state, modal behavior, keyboard paths, feedback, and recoverable flows.
-  - icon: 03
-    title: Evidence and iteration
-    details: Browser journeys, accessibility reviews, server checks, and honest limitations.
+markdownStyles: false
+title: Chase Carty | Portfolio
+description: UI/UX and frontend portfolio featuring Deep White Brand Studio and AI Career Atlas.
 ---
 
-<div class="work-hero">
+<script setup lang="ts">
+import { withBase } from 'vitepress'
 
-<div class="work-hero__label">Selected case study · 2026</div>
+const deepWhite = 'https://chaseac-cpu.github.io/is117-brand-studio-cc/'
+const work = withBase('/work.html')
+const caseStudy = work + '#deep-white-brand-studio'
+const atlas = withBase('/career-atlas.html')
+const resume = withBase('/resume.html')
+const about = withBase('/about.html')
+const contact = withBase('/contact.html')
+const media = (file: string) => withBase('/project-media/' + file)
+</script>
 
-<div class="work-hero__grid">
+<main class="portfolio-home">
+  <header class="field-intro">
+    <div>
+      <p class="portfolio-eyebrow">Chase Carty · UI/UX &amp; frontend</p>
+      <h1>I design and build responsive interfaces you can try.</h1>
+    </div>
+    <div class="field-intro__aside">
+      <p class="portfolio-lede">NJIT Business and Information Systems, Class of 2028. Seeking UI/UX and frontend internships.</p>
+      <div class="portfolio-actions">
+        <a class="portfolio-button portfolio-button--primary" href="#selected-work">See work</a>
+        <a class="portfolio-button" :href="resume">View Resume</a>
+      </div>
+    </div>
+  </header>
 
-<div class="work-hero__copy">
+  <section class="field-feature" aria-labelledby="deep-white-feature">
+    <div class="field-feature__copy">
+      <p class="portfolio-eyebrow">Featured case study · 2026</p>
+      <h2 id="deep-white-feature">Deep White Brand Studio</h2>
+      <p class="field-feature__summary">I designed two ways to shop the same product, from browsing to a simulated checkout.</p>
+      <div class="portfolio-actions field-feature__actions">
+        <a class="portfolio-button portfolio-button--primary" :href="caseStudy">Read the case study</a>
+      </div>
+    </div>
+    <figure class="field-feature__figure">
+      <a class="field-frame" :href="deepWhite" target="_self" aria-label="Open the live Deep White storefront">
+        <picture>
+          <source media="(max-width: 640px)" :srcset="media('deep-white-mobile.webp')" width="390" height="488" />
+          <img :src="media('deep-white-home.webp')" alt="Deep White storefront with an editorial hero and shopping entry point" width="960" height="600" fetchpriority="high" decoding="async" />
+        </picture>
+      </a>
+      <figcaption>
+        <span>Concept storefront. Checkout is a simulation.</span>
+        <a class="field-text-link" :href="deepWhite" target="_self">Open the live storefront <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true" focusable="false"><path d="M5 3h8v8M13 3 3 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </figcaption>
+    </figure>
+  </section>
 
-## Brand Studio
+  <section class="field-section" aria-labelledby="selected-work">
+    <div class="field-section__heading">
+      <div>
+        <p class="portfolio-eyebrow">Project index · 01–02</p>
+        <h2 id="selected-work" tabindex="-1">Selected work</h2>
+      </div>
+      <p>Two projects, with the screens and decisions behind each.</p>
+    </div>
+    <div class="field-grid">
+      <article class="field-card">
+        <a class="field-card__link" :href="caseStudy" aria-labelledby="deep-white-card-title" aria-describedby="deep-white-card-role">
+          <div class="field-card__media">
+            <img :src="media('deep-white-a.webp')" alt="" width="960" height="600" loading="lazy" decoding="async" />
+          </div>
+          <div class="field-card__copy">
+            <p class="portfolio-eyebrow">01 · E-commerce · 2026</p>
+            <h3 id="deep-white-card-title">Deep White Brand Studio</h3>
+            <p>How can a shopper review an order without introducing real payments or collecting personal information?</p>
+            <p id="deep-white-card-role" class="field-card__role">UI/UX design, frontend implementation, and interaction testing</p>
+            <span class="field-card__action">Read the case study <svg viewBox="0 0 16 16" width="16" height="16" fill="none" aria-hidden="true" focusable="false"><path d="M3 8h10m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+        </a>
+      </article>
+      <article class="field-card">
+        <a class="field-card__link" :href="atlas" aria-labelledby="atlas-card-title" aria-describedby="atlas-card-role">
+          <div class="field-card__media">
+            <img :src="media('career-atlas.webp')" alt="" width="960" height="600" loading="lazy" decoding="async" />
+          </div>
+          <div class="field-card__copy">
+            <p class="portfolio-eyebrow">02 · Research tool · 2026</p>
+            <h3 id="atlas-card-title">AI Career Atlas</h3>
+            <p>How can students tell which AI roles fit their stage when job titles don’t tell the whole story?</p>
+            <p id="atlas-card-role" class="field-card__role">Information architecture, research synthesis, and filter design</p>
+            <span class="field-card__action">Read the case study <svg viewBox="0 0 16 16" width="16" height="16" fill="none" aria-hidden="true" focusable="false"><path d="M3 8h10m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+        </a>
+      </article>
+    </div>
+  </section>
 
-**A/B e-commerce experience**
+  <section class="field-proof" aria-labelledby="field-proof-heading">
+    <h2 id="field-proof-heading">What you can inspect</h2>
+    <ul>
+      <li>Two storefront layouts and a working demo bag</li>
+      <li>Filterable research across 22 documented job examples</li>
+      <li>Case studies that distinguish tested behavior from open questions</li>
+    </ul>
+  </section>
 
-A complete interface study of identity, shopping state, checkout behavior, and responsive presentation for a fictional apparel brand.
-
-**My role**
-
-UI/UX design, frontend implementation, interaction planning, responsive review, test documentation
-
-<div class="work-hero__actions">
-  <a class="work-button work-button--orange" href="https://chaseac-cpu.github.io/is117-brand-studio-cc/" target="_self">Open the live storefront</a>
-  <a class="work-button" href="./work.html#deep-white-brand-studio">Read the case study</a>
-</div>
-
-</div>
-
-<a class="work-hero__preview" href="https://chaseac-cpu.github.io/is117-brand-studio-cc/" target="_self" aria-label="Open the live Deep White storefront">
-  <div class="browser-frame">
-    <div class="browser-frame__bar"><span></span><span></span><span></span><b>brandstudio / deep white</b></div>
-    <img src="https://raw.githubusercontent.com/chaseac-cpu/is117-brand-studio-cc/main/docs/explorations/index-branded-1440.png" alt="Real branded Brand Studio storefront rendered at 1440 pixels">
-  </div>
-</a>
-
-</div>
-
-</div>
-
-<div class="process-strip" aria-label="Design process">
-  <span><b>01</b> Define</span>
-  <span><b>02</b> Explore</span>
-  <span><b>03</b> Prototype</span>
-  <span><b>04</b> Test</span>
-  <span><b>05</b> Refine</span>
-</div>
-
-## Selected work
-
-<div class="project-index">
-
-<a class="project-row" href="./work.html#deep-white-brand-studio">
-  <span class="project-row__number">01</span>
-  <span class="project-row__title">Brand Studio</span>
-  <span class="project-row__type">UI/UX · Frontend · A/B study</span>
-  <span class="project-row__arrow">↗</span>
-</a>
-
-<a class="project-row" href="./opportunities/">
-  <span class="project-row__number">02</span>
-  <span class="project-row__title">AI Career Atlas</span>
-  <span class="project-row__type">Information architecture · Research</span>
-  <span class="project-row__arrow">↗</span>
-</a>
-
-</div>
-
-<div class="closing-grid">
-
-<div>
-
-## How I work
-
-I begin with a concrete reader and goal, compare choices against actual evidence, build the smallest useful interface, and verify behavior before presenting it as complete.
-
-</div>
-
-<div>
-
-## Currently growing
-
-My next focus is backend depth: APIs, database models, validation, security boundaries, failure recovery, and operational logging.
-
-</div>
-
-</div>
-
-<div class="contact-line">
-  <span>Let’s build something clear.</span>
-  <a href="https://www.linkedin.com/in/chase-carty-2b6bb7306/">LinkedIn ↗</a>
-  <a href="https://github.com/chaseac-cpu">GitHub ↗</a>
-</div>
+  <section class="field-outro" aria-labelledby="field-outro-heading">
+    <div>
+      <p class="portfolio-eyebrow">About &amp; contact</p>
+      <h2 id="field-outro-heading">I like knowing why an interface works.</h2>
+      <p>I turn a design decision into something people can try, then check where the experience holds up and where it needs work.</p>
+    </div>
+    <div class="portfolio-actions">
+      <a class="portfolio-button portfolio-button--primary" :href="contact">Get in touch</a>
+      <a class="field-text-link" :href="about">About me</a>
+    </div>
+  </section>
+</main>
