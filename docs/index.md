@@ -42,15 +42,15 @@ A complete interface study of identity, shopping state, checkout behavior, and r
 UI/UX design, frontend implementation, interaction planning, responsive review, test documentation
 
 <div class="work-hero__actions">
-  <a class="work-button work-button--orange" href="https://chaseac-cpu.github.io/is117-brand-studio-cc/build.html#build-ab">Try the live A/B study</a>
-  <a class="work-button" href="/work">Read the case study</a>
+  <a class="work-button work-button--orange" href="https://chaseac-cpu.github.io/is117-brand-studio-cc/">Open the live storefront</a>
+  <a class="work-button" href="./work.html#deep-white-brand-studio">Read the case study</a>
 </div>
 
 </div>
 
-<a class="work-hero__preview" href="https://chaseac-cpu.github.io/is117-brand-studio-cc/build.html#build-ab" aria-label="Open the Brand Studio live A/B study">
+<a class="work-hero__preview" href="https://chaseac-cpu.github.io/is117-brand-studio-cc/" aria-label="Open the live Deep White storefront">
   <div class="browser-frame">
-    <div class="browser-frame__bar"><span></span><span></span><span></span><b>brandstudio / build a/b</b></div>
+    <div class="browser-frame__bar"><span></span><span></span><span></span><b>brandstudio / deep white</b></div>
     <img src="https://raw.githubusercontent.com/chaseac-cpu/is117-brand-studio-cc/main/docs/explorations/index-branded-1440.png" alt="Real branded Brand Studio storefront rendered at 1440 pixels">
   </div>
 </a>
@@ -71,14 +71,14 @@ UI/UX design, frontend implementation, interaction planning, responsive review, 
 
 <div class="project-index">
 
-<a class="project-row" href="/work">
+<a class="project-row" href="./work.html#deep-white-brand-studio">
   <span class="project-row__number">01</span>
   <span class="project-row__title">Brand Studio</span>
   <span class="project-row__type">UI/UX · Frontend · A/B study</span>
   <span class="project-row__arrow">↗</span>
 </a>
 
-<a class="project-row" href="https://chaseac-cpu.github.io/ai-career-atlas/">
+<a class="project-row" href="./opportunities/">
   <span class="project-row__number">02</span>
   <span class="project-row__title">AI Career Atlas</span>
   <span class="project-row__type">Information architecture · Research</span>
