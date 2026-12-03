@@ -348,3 +348,5 @@ a.portfolio-button:focus-visible,
   .field-intro h1 { font-size: 1.9rem; }
   .field-intro .portfolio-lede { font-size: 1rem; }
 }
+
+.field-card__launch { padding: 0 20px 18px; }

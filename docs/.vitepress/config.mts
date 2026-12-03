@@ -1,4 +1,5 @@
 import { defineConfig } from 'vitepress'
+const atlasPages = ["job-research.md", "landscape.md", "learning-path.md", "portfolio.md", "sources.md", "opportunities/**", "roles/**"]
 const portfolioPages = new Set([
   'index.md', 'work.md', 'career-atlas.md', 'about.md', 'resume.md', 'contact.md'
 ])
@@ -8,6 +9,7 @@ export default defineConfig({
   "description": "Chase Carty's frontend, applied-AI, and digital project portfolio.",
   "base": "/ai-career-atlas/",
   "lastUpdated": true,
+  srcExclude: atlasPages,
   transformPageData(page) {
     if (!portfolioPages.has(page.relativePath)) return
     Object.assign(page.frontmatter, {

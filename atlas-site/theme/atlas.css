@@ -1,0 +1,70 @@
+:root {
+  --vp-c-bg: #f8fbff;
+  --vp-c-bg-alt: #eaf1fa;
+  --vp-c-bg-soft: #edf3fb;
+  --vp-c-text-1: #14253b;
+  --vp-c-text-2: #42556b;
+  --vp-c-brand-1: #244e9d;
+  --vp-c-brand-2: #193c80;
+  --vp-c-brand-3: #244e9d;
+  --vp-c-brand-soft: #dce9fc;
+  --vp-c-divider: #c6d3e4;
+  --vp-c-border: #8098b5;
+  --vp-button-brand-bg: #244e9d;
+  --vp-button-brand-hover-bg: #193c80;
+  --vp-button-brand-active-bg: #17356f;
+  --vp-button-brand-text: #fff;
+  --vp-home-hero-name-color: #244e9d;
+}
+.dark {
+  --vp-c-bg: #102034;
+  --vp-c-bg-alt: #0d1b2d;
+  --vp-c-bg-elv: #182b42;
+  --vp-c-bg-soft: #192e46;
+  --vp-c-text-1: #f4f8ff;
+  --vp-c-text-2: #bed0e8;
+  --vp-c-brand-1: #accdff;
+  --vp-c-brand-2: #d2e4ff;
+  --vp-c-brand-3: #accdff;
+  --vp-c-brand-soft: #25466e;
+  --vp-c-divider: #476487;
+  --vp-c-border: #83a0c6;
+  --vp-home-hero-name-color: #accdff;
+}
+.VPNavBarTitle .title { font-weight: 750; letter-spacing: -.03em; }
+.VPNavBarTitle .logo { width: 26px; height: 26px; }
+.atlas-launch { width:min(100% - 40px, 1120px); margin-inline:auto; padding:56px 0 48px; }
+.atlas-hero { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr); gap:36px; align-items:center; }
+.atlas-kicker { margin:0 0 14px; color:var(--vp-c-brand-1); font:700 .85rem/1.45 var(--vp-font-family-mono); letter-spacing:.08em; text-transform:uppercase; }
+.atlas-hero h1 { max-width:14ch; font-size:clamp(2.25rem,5vw,4.6rem); line-height:1.04; letter-spacing:-.057em; margin:0 0 18px; font-weight:780; }
+.atlas-hero .atlas-lede { max-width:53ch; color:var(--vp-c-text-2); font-size:1.125rem; line-height:1.6; margin:0 0 23px; }
+.atlas-actions { display:flex; flex-wrap:wrap; gap:10px; }
+.atlas-actions a { min-height:46px; padding:10px 16px; display:inline-flex; align-items:center; border:1px solid var(--vp-c-border); border-radius:8px; font-weight:650; }
+.atlas-actions .atlas-main-action { background:var(--vp-button-brand-bg); border-color:transparent; color:#fff; }
+.atlas-actions .atlas-main-action:hover { background:var(--vp-button-brand-hover-bg); }
+.atlas-actions a:not(.atlas-main-action):hover { background:var(--vp-c-bg-soft); }
+.atlas-brief { border:1px solid var(--vp-c-divider); border-radius:16px; padding:23px; background:var(--vp-c-bg-soft); min-width:0; }
+.atlas-brief h2 { font-size:1.25rem; font-weight:750; margin:0 0 9px; }
+.atlas-brief p { color:var(--vp-c-text-2); margin:0; }
+.atlas-brief dl { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin:20px 0 12px; }
+.atlas-brief dt { font-size:.9rem; color:var(--vp-c-text-2); }
+.atlas-brief dd { margin:0; font-weight:750; font-size:1.85rem; line-height:1.2; letter-spacing:-.04em; }
+.atlas-paths { margin-top:48px; }
+.atlas-paths h2 { font-size:1.6rem; letter-spacing:-.03em; margin:0 0 13px; font-weight:750; }
+.atlas-paths ul { padding:0; margin:0; list-style:none; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+.atlas-paths a { display:grid; gap:6px; height:100%; padding:17px; border:1px solid var(--vp-c-divider); border-radius:12px; }
+.atlas-paths a:hover { background:var(--vp-c-bg-soft); border-color:var(--vp-c-border); }
+.atlas-paths strong { color:var(--vp-c-brand-1); }
+.atlas-paths span { font-size:.96rem; color:var(--vp-c-text-2); }
+.atlas-launch a:focus-visible, .VPNav a:focus-visible, .VPNav button:focus-visible { outline:2px solid var(--vp-c-brand-1); outline-offset:3px; }
+@media (max-width:700px) {
+  .atlas-launch { width:min(100% - 32px,1120px); padding-top:36px; }
+  .atlas-hero,.atlas-paths ul { grid-template-columns:1fr; }
+  .atlas-hero { gap:21px; }
+  .atlas-paths { margin-top:32px; }
+}
+@media (prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto !important; animation-duration:.01ms !important; transition-duration:.01ms !important; } }
+
+.atlas-launch .atlas-paths li { margin:0; }
+.atlas-launch :is(.atlas-actions, .atlas-paths) a { text-decoration:none; }
+.atlas-launch .atlas-paths a:hover strong { text-decoration:underline; text-underline-offset:3px; }

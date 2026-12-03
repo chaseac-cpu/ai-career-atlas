@@ -12,6 +12,7 @@ const deepWhite = 'https://chaseac-cpu.github.io/is117-brand-studio-cc/'
 const work = withBase('/work.html')
 const caseStudy = work + '#deep-white-brand-studio'
 const atlas = withBase('/career-atlas.html')
+const atlasSite = withBase('/atlas/')
 const resume = withBase('/resume.html')
 const about = withBase('/about.html')
 const contact = withBase('/contact.html')
@@ -85,13 +86,14 @@ const media = (file: string) => withBase('/project-media/' + file)
             <img :src="media('career-atlas.webp')" alt="" width="960" height="600" loading="lazy" decoding="async" />
           </div>
           <div class="field-card__copy">
-            <p class="portfolio-eyebrow">02 · Research tool · 2026</p>
+            <p class="portfolio-eyebrow">02 · Career research website · 2026</p>
             <h3 id="atlas-card-title">AI Career Atlas</h3>
             <p>How can students tell which AI roles fit their stage when job titles don’t tell the whole story?</p>
             <p id="atlas-card-role" class="field-card__role">Information architecture, research synthesis, and filter design</p>
             <span class="field-card__action">Read the case study <svg viewBox="0 0 16 16" width="16" height="16" fill="none" aria-hidden="true" focusable="false"><path d="M3 8h10m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           </div>
         </a>
+        <div class="field-card__launch"><a class="field-text-link" :href="atlasSite" target="_self">Open the AI Career Atlas website</a></div>
       </article>
     </div>
   </section>

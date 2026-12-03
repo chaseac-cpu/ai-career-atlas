@@ -6,7 +6,7 @@ const text = (path) => readFile(new URL(path, dist), 'utf8')
 
 const [home, work, atlas, about, contact, resume, research, pdf] = await Promise.all([
   text('index.html'), text('work.html'), text('career-atlas.html'), text('about.html'),
-  text('contact.html'), text('resume.html'), text('opportunities/index.html'),
+  text('contact.html'), text('resume.html'), text('atlas/opportunities/index.html'),
   readFile(new URL('Chase-Carty-Resume.pdf', dist))
 ])
 
@@ -16,7 +16,13 @@ for (const page of [home, work, atlas, about, contact, resume]) {
 assert.match(home, /href="\/ai-career-atlas\/work\.html#deep-white-brand-studio"/)
 assert.match(work, /id="deep-white-brand-studio"/)
 assert.match(home, /href="\/ai-career-atlas\/career-atlas\.html"/)
-assert.match(atlas, /href="[^"]*opportunities\//)
+assert.match(atlas, /href="\/ai-career-atlas\/atlas\/" target="_self"/)
+assert.match(home, /href="\/ai-career-atlas\/atlas\/" target="_self"/)
+const launch = await text('atlas/index.html')
+assert.match(launch, /<title>AI Career Atlas<\/title>/)
+assert.match(launch, /href="\/ai-career-atlas\/atlas\/opportunities\/"/)
+assert.doesNotMatch(launch, /Portfolio footer|\/resume\.html/)
+assert.match(await text('opportunities/index.html'), /window\.location\.replace\(["']\/ai-career-atlas\/atlas\/opportunities\//)
 assert.match(about, /href="[^"]*career-atlas\.html"/)
 assert.match(contact, /Message me on LinkedIn/)
 assert.match(home, /project-media\/deep-white-home\.webp/)

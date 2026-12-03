@@ -37,7 +37,7 @@ A.S. Business Administration · May 2026
 
 - Organized dated AI job examples by career stage with a searchable, filterable interface.
 
-[Read the case study](./career-atlas.md) · [Open the research tool](./opportunities/)
+[Read the case study](./career-atlas.md) · <a href="./atlas/" target="_self">Open the AI Career Atlas website</a>
 
 ## Experience
 

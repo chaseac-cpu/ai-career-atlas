@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "docs:dev": "vitepress dev docs",
-    "docs:build": "vitepress build docs && node scripts/check-portfolio.mjs",
+    "docs:build": "vitepress build docs && node scripts/build-atlas.mjs && node scripts/check-portfolio.mjs",
     "docs:preview": "vitepress preview docs"
   },
   "devDependencies": {

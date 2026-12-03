@@ -13,8 +13,8 @@ import { withBase } from 'vitepress'
 A job title does not explain what you would do, what qualifies you, or what you can learn from it. I organized a research snapshot so someone can start with their career stage, inspect real examples, and see which claims come from employers versus portfolio guidance.
 
 <div class="portfolio-actions">
-  <a class="portfolio-button portfolio-button--primary" :href="withBase('/opportunities/')">Try the job example finder</a>
-  <a class="portfolio-button" :href="withBase('/sources.html#job-example-methodology')">Read the research methodology</a>
+  <a class="portfolio-button portfolio-button--primary" :href="withBase('/atlas/')" target="_self">Open the AI Career Atlas website</a>
+  <a class="portfolio-button" :href="withBase('/atlas/opportunities/')" target="_self">Try the job example finder</a>
 </div>
 
 <figure class="atlas-case-figure">
