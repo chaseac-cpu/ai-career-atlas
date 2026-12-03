@@ -9,7 +9,7 @@ hero:
       text: Explore selected work
       link: /work
     - theme: alt
-      text: View résumé
+      text: View Resume
       link: /resume
 features:
   - icon: 01

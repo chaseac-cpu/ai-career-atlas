@@ -10,7 +10,7 @@ export default defineConfig({
       { "text": "Home", "link": "/" },
       { "text": "Work", "link": "/work" },
       { "text": "About", "link": "/about" },
-      { "text": "Résumé", "link": "/resume" },
+      { "text": "Resume", "link": "/resume" },
       { "text": "Contact", "link": "/contact" }
     ],
     "sidebar": [
@@ -19,7 +19,7 @@ export default defineConfig({
         "items": [
           { "text": "About Chase", "link": "/about" },
           { "text": "Selected work", "link": "/work" },
-          { "text": "Résumé", "link": "/resume" },
+          { "text": "Resume", "link": "/resume" },
           { "text": "Contact", "link": "/contact" },
           { "text": "Implementation plan", "link": "/portfolio" }
         ]
