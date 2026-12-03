@@ -1,15 +1,15 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap');
 
 @font-face {
-  font-family: "Fraunces";
-  src: url("./fonts/fraunces-display.woff2") format("woff2");
+  font-family: "Space Grotesk";
+  src: url("./fonts/space-grotesk-display.woff2") format("woff2");
   font-style: normal;
-  font-weight: 800 900;
+  font-weight: 300 700;
   font-display: swap;
 }
 
 :root {
-  --atlas-font-display: "Transcity", "Fraunces", Georgia, serif;
+  --atlas-font-display: "Space Grotesk", Inter, "Segoe UI", Arial, sans-serif;
   --atlas-orange: #ed7a2d;
   --atlas-green: #155d3c;
   --atlas-cream: #fffdf7;
@@ -95,10 +95,10 @@ body {
 .VPHero .text {
   max-width: 920px;
   font-family: var(--atlas-font-display);
-  font-size: clamp(50px, 7vw, 108px);
-  line-height: 1;
-  font-weight: 900;
-  letter-spacing: -.035em;
+  font-size: clamp(50px, 6.6vw, 100px);
+  line-height: 1.02;
+  font-weight: 700;
+  letter-spacing: -.065em;
   text-wrap: balance;
 }
 
@@ -151,8 +151,8 @@ body {
 .vp-doc h1,
 .vp-doc h2 {
   font-family: var(--atlas-font-display);
-  font-weight: 800;
-  letter-spacing: -.025em;
+  font-weight: 700;
+  letter-spacing: -.045em;
 }
 
 .work-hero {
@@ -335,8 +335,8 @@ body {
 .project-row__title {
   font-family: var(--atlas-font-display);
   font-size: clamp(24px, 4vw, 44px);
-  font-weight: 900;
-  letter-spacing: -.025em;
+  font-weight: 700;
+  letter-spacing: -.045em;
 }
 
 .closing-grid {
