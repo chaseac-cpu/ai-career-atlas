@@ -1,48 +1,63 @@
 ---
 layout: home
 hero:
-  name: AI Career Atlas
-  text: Find your place in AI.
-  tagline: Explore the roles. Understand the work. Build evidence that you can do it.
+  name: Chase Carty
+  text: I build clear, testable digital experiences.
+  tagline: I’m curious about how systems work, where frontend meets AI, and how thoughtful evidence turns ideas into useful decisions.
   image:
-    src: /compass.svg
-    alt: AI Career Atlas compass
+    src: /portrait-placeholder.svg
+    alt: Chase Carty portfolio monogram
   actions:
     - theme: brand
-      text: Find internships & entry roles
-      link: /opportunities/getting-started
+      text: Explore my work
+      link: /work
     - theme: alt
-      text: Browse 22 real job examples
-      link: /opportunities/
+      text: Meet Chase
+      link: /about
 features:
-  - icon: 🧭
-    title: Decode the titles
-    details: Forward deployed, applied AI, agent engineering — understand what these jobs involve.
-    link: /landscape
-  - icon: 🛠️
-    title: Build proof of skill
-    details: Turn a role into a focused project with a baseline, evaluation, and honest failure analysis.
+  - icon: 🧱
+    title: Design meets engineering
+    details: Reusable components, clear visual hierarchy, responsive layouts, and interfaces that explain changing state.
+    link: /work
+  - icon: 🧪
+    title: Evidence before assumptions
+    details: Human-observed behavior, real-browser checks, server tests, and honest reporting of what a result actually proves.
     link: /portfolio
-  - icon: 🔎
-    title: Follow the evidence
-    details: Dated employer sources and a clear distinction between observed titles and career guidance.
-    link: /sources
+  - icon: 🌱
+    title: Growing backend depth
+    details: APIs, databases, validation, security boundaries, failure recovery, and operational logging are my next focus.
+    link: /about
 ---
 
-<div class="research-note">Field notes · Reviewed November 5, 2026</div>
+<div class="portfolio-intro">
 
-## A job title is only the starting point
+## Selected project
 
-An AI Engineer may build a product feature. A Forward Deployed Engineer may work inside a customer's business. An Evaluation Engineer may measure whether either system works. Start with the work you want to own, then investigate the employer's version of the role.
+### Deep White Brand Studio
 
-New to the field? Start with [internships and entry-level opportunities](./opportunities/getting-started.md), [compare eight role families](./roles/index.md), then choose a [portfolio experiment](./portfolio.md).
+A branded A/B storefront for a fictional white T-shirt, with reusable components, editable shopping state, simulated checkout, modal interactions, reloadable demo history, and both local and static-deployment storage paths.
 
-## Real descriptions, useful distinctions
+<div class="portfolio-actions">
+  <a class="vp-button vp-button-brand" href="https://chaseac-cpu.github.io/is117-brand-studio-cc/build.html#build-ab">Try the live project</a>
+  <a class="vp-button" href="https://github.com/chaseac-cpu/is117-brand-studio-cc">View source &amp; tests</a>
+  <a class="vp-button" href="/work">Read the case study</a>
+</div>
 
-Explore **22 U.S. examples across 18 employers**: seven internships/co-ops, seven entry-level or early-career jobs, four mid-level examples, and four senior/staff examples. Each includes a dated original source, level evidence, eligibility, pay context, and a suggested way to demonstrate the work.
+</div>
 
-[Search the research collection](./opportunities/index.md) · [See emerging titles](./opportunities/emerging-titles.md) · [Compare experience levels](./opportunities/levels.md)
+<div class="portfolio-principles">
 
-::: tip About this guide
-An independent research snapshot and learning resource, not a live jobs feed. Role summaries and learning plans are editorial synthesis. Verify current requirements on the employer's website.
-:::
+## How I work
+
+- **Make the problem concrete.** Turn a broad idea into a reader, goal, story, and observable check.
+- **Keep evidence visible.** Separate implementation, automated findings, AI assistance, and human observations.
+- **Protect the user.** Avoid real payment, unnecessary personal data, unsupported product claims, or false urgency.
+- **Build for understanding.** A polished result should also be readable, usable, responsive, and explainable.
+
+</div>
+
+## Let’s connect
+
+I’m continuing to develop toward applied AI engineering and broader software engineering work. My next step is deeper backend practice, especially APIs, databases, validation, security, and failure recovery.
+
+[View LinkedIn](https://www.linkedin.com/in/chase-carty-2b6bb7306/) · [View GitHub](https://github.com/chaseac-cpu) · [Read about me](/about)

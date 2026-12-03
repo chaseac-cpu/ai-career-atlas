@@ -15,6 +15,8 @@ A VitePress research site about emerging AI careers: Forward Deployed Engineer, 
 - Learning plan, portfolio ideas, and job research worksheet.
 - Dated employer sources and explicit research limitations.
 - Full-text local search, dark mode, automatic Pages deployment.
+- [Portfolio implementation plan](https://chaseac-cpu.github.io/ai-career-atlas/portfolio.html)
+- [Portfolio implementation source](docs/portfolio.md)
 
 Research reviewed November 5, 2026. Independent editorial guidance, not a live vacancy feed.
 
