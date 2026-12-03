@@ -26,7 +26,7 @@ A branded A/B storefront that combines reusable components, state management, mo
 - Reviewed desktop and 390 px layouts and keyboard/dialog behavior.
 - Documented tests, evidence, remaining human observations, and unsupported claims.
 
-[Live project](https://chaseac-cpu.github.io/is117-brand-studio-cc/) · [Source repository](https://github.com/chaseac-cpu/is117-brand-studio-cc)
+<a href="https://chaseac-cpu.github.io/is117-brand-studio-cc/" target="_self">Live project</a> · [Source repository](https://github.com/chaseac-cpu/is117-brand-studio-cc)
 
 ## Development interests
 

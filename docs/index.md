@@ -42,13 +42,13 @@ A complete interface study of identity, shopping state, checkout behavior, and r
 UI/UX design, frontend implementation, interaction planning, responsive review, test documentation
 
 <div class="work-hero__actions">
-  <a class="work-button work-button--orange" href="https://chaseac-cpu.github.io/is117-brand-studio-cc/">Open the live storefront</a>
+  <a class="work-button work-button--orange" href="https://chaseac-cpu.github.io/is117-brand-studio-cc/" target="_self">Open the live storefront</a>
   <a class="work-button" href="./work.html#deep-white-brand-studio">Read the case study</a>
 </div>
 
 </div>
 
-<a class="work-hero__preview" href="https://chaseac-cpu.github.io/is117-brand-studio-cc/" aria-label="Open the live Deep White storefront">
+<a class="work-hero__preview" href="https://chaseac-cpu.github.io/is117-brand-studio-cc/" target="_self" aria-label="Open the live Deep White storefront">
   <div class="browser-frame">
     <div class="browser-frame__bar"><span></span><span></span><span></span><b>brandstudio / deep white</b></div>
     <img src="https://raw.githubusercontent.com/chaseac-cpu/is117-brand-studio-cc/main/docs/explorations/index-branded-1440.png" alt="Real branded Brand Studio storefront rendered at 1440 pixels">

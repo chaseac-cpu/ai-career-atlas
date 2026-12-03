@@ -22,8 +22,8 @@ A small brand needs to express identity and let a shopper choose, edit, review, 
 
 The project record reports 9 server tests and 25 Chromium cases passing in the latest recorded run. It also includes reload, duplicate-submit, rollback, lost-response, and order-history coverage. AI render review found no horizontal overflow at the inspected widths, but real classmate observations and the final preference remain pending.
 
-- [Open the live storefront](https://chaseac-cpu.github.io/is117-brand-studio-cc/)
-- [View the Build A/B study record](https://chaseac-cpu.github.io/is117-brand-studio-cc/build.html#build-ab)
+- <a href="https://chaseac-cpu.github.io/is117-brand-studio-cc/" target="_self">Open the live storefront</a>
+- <a href="https://chaseac-cpu.github.io/is117-brand-studio-cc/build.html#build-ab" target="_self">View the Build A/B study record</a>
 - [View source and tests](https://github.com/chaseac-cpu/is117-brand-studio-cc)
 
 ### What I learned

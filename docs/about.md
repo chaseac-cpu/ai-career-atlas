@@ -19,7 +19,7 @@ I do not present class projects as professional engineering experience. The work
 
 ## Selected work
 
-- [Deep White Brand Studio](https://chaseac-cpu.github.io/is117-brand-studio-cc/) — a branded storefront with A/B layouts, reusable components, simulated checkout, persistence, and browser verification.
+- <a href="https://chaseac-cpu.github.io/is117-brand-studio-cc/" target="_self">Deep White Brand Studio</a> — a branded storefront with A/B layouts, reusable components, simulated checkout, persistence, and browser verification.
 - [Brand Studio repository](https://github.com/chaseac-cpu/is117-brand-studio-cc) — source code, tests, implementation decisions, evidence, and limitations.
 - [AI Career Atlas](./) — career research, role guides, employer-source distinctions, and a portfolio planning record.
 - [Career Atlas repository](https://github.com/chaseac-cpu/ai-career-atlas) — source for the research site and documentation.

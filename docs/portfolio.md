@@ -106,7 +106,7 @@ Then ask the classmate to describe how they would test it, including one normal 
 
 Do not fill these fields with assumed feedback or claim a reviewer has approved the plan. The revision should change this existing documentation page and include links to the before/after plan or issue if the page changes materially.
 
-**Implemented evidence:** The [Brand Studio repository](https://github.com/chaseac-cpu/is117-brand-studio-cc) now contains reusable storefront components and changing application state. Version A uses an editable bag, while Version B sends a selected size and quantity directly to review. Both versions share the product data, identity tokens, styling guidance, and order-recovery behavior. The live [A/B project record](https://chaseac-cpu.github.io/is117-brand-studio-cc/build.html#build-ab) demonstrates the implementation and separates it from marketing claims.
+**Implemented evidence:** The [Brand Studio repository](https://github.com/chaseac-cpu/is117-brand-studio-cc) now contains reusable storefront components and changing application state. Version A uses an editable bag, while Version B sends a selected size and quantity directly to review. Both versions share the product data, identity tokens, styling guidance, and order-recovery behavior. The live <a href="https://chaseac-cpu.github.io/is117-brand-studio-cc/build.html#build-ab" target="_self">A/B project record</a> demonstrates the implementation and separates it from marketing claims.
 
 ### Implemented verification
 
