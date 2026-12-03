@@ -2,67 +2,113 @@
 layout: home
 hero:
   name: Chase Carty
-  text: I make digital systems clear, usable, and testable.
-  tagline: I work across frontend implementation, applied-AI research, visual decisions, and evidence-led communication.
+  text: UI/UX designer & frontend builder
+  tagline: I turn product questions into clear interfaces, testable interactions, and documented decisions.
   actions:
     - theme: brand
-      text: View selected work
+      text: Explore selected work
       link: /work
     - theme: alt
-      text: About Chase
-      link: /about
+      text: View résumé
+      link: /resume
 features:
   - icon: 01
-    title: Frontend & state
-    details: Responsive interfaces, reusable components, changing state, persistence, and recoverable interactions.
-    link: /work
+    title: Interface design
+    details: Responsive layouts, visual hierarchy, reusable components, and coherent design systems.
   - icon: 02
-    title: Evidence & testing
-    details: User stories, server checks, browser journeys, keyboard and phone reviews, and honest limitations.
-    link: /portfolio
+    title: Interaction design
+    details: Shopper state, modal behavior, keyboard paths, feedback, and recoverable flows.
   - icon: 03
-    title: Current growth
-    details: Deepening API, database, validation, security, and failure-recovery practice.
-    link: /about
+    title: Evidence and iteration
+    details: Browser journeys, accessibility reviews, server checks, and honest limitations.
 ---
 
-<div class="portfolio-intro">
+<div class="work-hero">
 
-## Selected project · 01
+<div class="work-hero__label">Selected case study · 2026</div>
 
-### Brand Studio
+<div class="work-hero__grid">
 
-A branded A/B storefront for a fictional plain T-shirt. The project demonstrates component reuse, changing shopper state, modal interactions, persistent demo orders, responsive layouts, and observable implementation checks.
+<div class="work-hero__copy">
 
-<div class="portfolio-actions">
-  <a class="vp-button vp-button-brand" href="https://chaseac-cpu.github.io/is117-brand-studio-cc/build.html#build-ab">Try both versions</a>
-  <a class="vp-button" href="/work">Read case study</a>
-  <a class="vp-button" href="https://github.com/chaseac-cpu/is117-brand-studio-cc">View source</a>
+## Brand Studio
+
+**A/B e-commerce experience**
+
+A complete interface study of identity, shopping state, checkout behavior, and responsive presentation for a fictional apparel brand.
+
+**My role**
+
+UI/UX design, frontend implementation, interaction planning, responsive review, test documentation
+
+<div class="work-hero__actions">
+  <a class="work-button work-button--orange" href="https://chaseac-cpu.github.io/is117-brand-studio-cc/build.html#build-ab">Try the live A/B study</a>
+  <a class="work-button" href="/work">Read the case study</a>
 </div>
 
+</div>
+
+<a class="work-hero__preview" href="https://chaseac-cpu.github.io/is117-brand-studio-cc/build.html#build-ab" aria-label="Open the Brand Studio live A/B study">
+  <div class="browser-frame">
+    <div class="browser-frame__bar"><span></span><span></span><span></span><b>brandstudio / build a/b</b></div>
+    <img src="https://raw.githubusercontent.com/chaseac-cpu/is117-brand-studio-cc/main/docs/explorations/index-branded-1440.png" alt="Real branded Brand Studio storefront rendered at 1440 pixels">
+  </div>
+</a>
+
+</div>
+
+</div>
+
+<div class="process-strip" aria-label="Design process">
+  <span><b>01</b> Define</span>
+  <span><b>02</b> Explore</span>
+  <span><b>03</b> Prototype</span>
+  <span><b>04</b> Test</span>
+  <span><b>05</b> Refine</span>
 </div>
 
 ## Selected work
 
-| Project | Main contribution | Evidence |
-| --- | --- | --- |
-| [Brand Studio](https://chaseac-cpu.github.io/is117-brand-studio-cc/) | Frontend, state, A/B layouts, persistence | 9 server tests and 25 Chromium cases in the project record |
-| [AI Career Atlas](https://chaseac-cpu.github.io/ai-career-atlas/opportunities/) | Career research and source distinctions | 22 documented examples across 18 employers |
+<div class="project-index">
 
-<div class="portfolio-principles">
+<a class="project-row" href="/work">
+  <span class="project-row__number">01</span>
+  <span class="project-row__title">Brand Studio</span>
+  <span class="project-row__type">UI/UX · Frontend · A/B study</span>
+  <span class="project-row__arrow">↗</span>
+</a>
 
-## How I work
-
-1. **Frame the problem.** Identify the reader, goal, constraint, and assumptions.
-2. **Compare options.** Keep alternatives connected to evidence and a clear tradeoff.
-3. **Build visibly.** Reuse components and preserve one coherent visual system.
-4. **Test behavior.** Check normal, invalid, keyboard, narrow-screen, and recovery paths.
-5. **Report honestly.** Separate observed results from hypotheses and future work.
+<a class="project-row" href="https://chaseac-cpu.github.io/ai-career-atlas/">
+  <span class="project-row__number">02</span>
+  <span class="project-row__title">AI Career Atlas</span>
+  <span class="project-row__type">Information architecture · Research</span>
+  <span class="project-row__arrow">↗</span>
+</a>
 
 </div>
 
-## Next direction
+<div class="closing-grid">
 
-I am developing stronger backend depth alongside frontend and applied-AI practice. My immediate focus is APIs, databases, validation, security boundaries, failure recovery, and operational logging.
+<div>
 
-[LinkedIn](https://www.linkedin.com/in/chase-carty-2b6bb7306/) · [GitHub](https://github.com/chaseac-cpu) · [About Chase](/about)
+## How I work
+
+I begin with a concrete reader and goal, compare choices against actual evidence, build the smallest useful interface, and verify behavior before presenting it as complete.
+
+</div>
+
+<div>
+
+## Currently growing
+
+My next focus is backend depth: APIs, database models, validation, security boundaries, failure recovery, and operational logging.
+
+</div>
+
+</div>
+
+<div class="contact-line">
+  <span>Let’s build something clear.</span>
+  <a href="https://www.linkedin.com/in/chase-carty-2b6bb7306/">LinkedIn ↗</a>
+  <a href="https://github.com/chaseac-cpu">GitHub ↗</a>
+</div>
