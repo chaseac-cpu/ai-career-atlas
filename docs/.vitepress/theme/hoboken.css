@@ -38,7 +38,7 @@
   letter-spacing: -.05em;
 }
 
-.hoboken-home .hoboken-kicker, .hoboken-hero figcaption {
+.hoboken-home .hoboken-kicker {
   font-family: var(--atlas-font-display);
   font-size: .75rem;
   line-height: 1.4;
@@ -47,24 +47,52 @@
   text-transform: uppercase;
 }
 
-.hoboken-kicker span, .hoboken-hero figcaption span span {
+.hoboken-kicker span {
   margin-inline: .25em;
   opacity: .8;
 }
 
 .hoboken-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   color: var(--light);
-  background: radial-gradient(ellipse at 75% 60%, #25201d, transparent 70%), var(--night);
+  background: var(--night);
   border-bottom: 1px solid #382d28;
 }
 
-.hoboken-hero__layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.16fr);
-  align-items: center;
-  gap: clamp(28px, 6vw, 90px);
-  padding-block: clamp(40px, 7.7vw, 108px);
+.hoboken-hero__backdrop {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 46%;
+  opacity: .82;
+  pointer-events: none;
 }
+
+/* Keep the left edge dark for readable text and blend the photo into the hero edges. */
+.hoboken-hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    linear-gradient(90deg, #151516 0%, rgba(21, 21, 22, .97) 22%, rgba(21, 21, 22, .83) 42%, rgba(21, 21, 22, .27) 71%, rgba(21, 21, 22, .14)),
+    linear-gradient(0deg, #151516 0%, rgba(21, 21, 22, .25) 25%, transparent 62%, rgba(21, 21, 22, .4) 100%);
+}
+
+.hoboken-hero__layout {
+  display: flex;
+  align-items: center;
+  min-height: clamp(475px, 43vw, 650px);
+  padding-block: clamp(58px, 7vw, 100px);
+}
+
+.hoboken-hero__copy { width: min(100%, 460px); }
 
 .hoboken-hero__copy .hoboken-kicker { color: var(--sand); }
 
@@ -119,42 +147,6 @@
   outline: 2px solid #ffd1ad;
   outline-offset: 3px;
   box-shadow: 0 0 0 3px var(--night), 0 0 0 5px #ffd1ad;
-}
-
-.hoboken-hero__art {
-  position: relative;
-  margin: 0;
-  padding: clamp(6px, 1vw, 12px);
-  border: 1px solid #6b5444;
-  background: #1a1817;
-}
-
-.hoboken-hero__art img {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: cover;
-  aspect-ratio: 3 / 2;
-}
-
-.hoboken-hero__art::after {
-  content: "";
-  position: absolute;
-  inset: clamp(6px, 1vw, 12px) clamp(6px, 1vw, 12px) 35px;
-  pointer-events: none;
-  opacity: .23;
-  background: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.84' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23grain)' opacity='.32'/%3E%3C/svg%3E");
-  background-size: 160px;
-}
-
-.hoboken-hero figcaption {
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 3px 10px;
-  padding: 9px 2px 0;
-  color: #e3c5ab;
-  font-size: .6875rem;
 }
 
 .hoboken-work { padding-block: clamp(42px, 6.5vw, 86px) 28px; }
@@ -253,12 +245,23 @@
 .hoboken-credit a { display: inline-flex; align-items: center; min-height: 44px; }
 
 @media (max-width: 760px) {
-  .hoboken-hero__layout, .hoboken-grid { grid-template-columns: minmax(0, 1fr); }
-  .hoboken-hero__layout { padding-block: 32px 24px; gap: 26px; }
+  .hoboken-grid { grid-template-columns: minmax(0, 1fr); }
+  .hoboken-hero__layout {
+    align-items: start;
+    min-height: 440px;
+    padding-block: 42px 150px;
+  }
+  .hoboken-hero__backdrop {
+    inset-block-start: auto;
+    height: 78%;
+    object-position: 56% 40%;
+  }
+  .hoboken-hero::before {
+    background: linear-gradient(180deg, #151516 0%, rgba(21, 21, 22, .94) 32%, rgba(21, 21, 22, .65) 54%, rgba(21, 21, 22, .18) 77%, #151516 100%);
+  }
   .hoboken-hero h1 { font-size: clamp(2.875rem, 12.5vw, 5.75rem); margin-block: 14px 12px; }
   .hoboken-hero h1 span { display: inline; }
   .hoboken-hero .portfolio-actions { margin-top: 18px; }
-  .hoboken-hero__art img { aspect-ratio: 16 / 9; object-position: center 57%; }
 }
 
 @media (max-width: 640px) {

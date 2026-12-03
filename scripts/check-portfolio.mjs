@@ -29,6 +29,8 @@ assert.match(home, /id="selected-work"/)
 assert.match(home, /id="hoboken-outro-heading"/)
 assert.doesNotMatch(home, /&lt;section class=&quot;hoboken/)
 assert.match(home, /I connect business and technology to build tools people can actually use/)
+assert.match(home, /<img class="hoboken-hero__backdrop"[^>]*alt=""/)
+assert.doesNotMatch(home, /hoboken-hero__art/)
 assert.match(home, /project-media\/hoboken-skyline\.webp/)
 for (const file of ['hoboken-skyline.webp', 'hoboken-skyline-640.webp']) {
   const webp = await readFile(new URL('project-media/' + file, dist))

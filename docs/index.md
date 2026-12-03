@@ -20,6 +20,7 @@ const media = (file: string) => withBase('/project-media/' + file)
 
 <main class="portfolio-home hoboken-home">
   <header class="hoboken-hero">
+    <img class="hoboken-hero__backdrop" :src="media('hoboken-skyline.webp')" :srcset="media('hoboken-skyline-640.webp') + ' 640w, ' + media('hoboken-skyline.webp') + ' 1280w'" sizes="100vw" width="1280" height="853" alt="" fetchpriority="high" decoding="async" />
     <div class="hoboken-wrap hoboken-hero__layout">
       <div class="hoboken-hero__copy">
         <p class="hoboken-kicker">Business information systems <span aria-hidden="true">/</span> NJIT</p>
@@ -30,10 +31,6 @@ const media = (file: string) => withBase('/project-media/' + file)
           <a class="portfolio-button" :href="resume">View Resume</a>
         </div>
       </div>
-      <figure class="hoboken-hero__art">
-        <img :src="media('hoboken-skyline.webp')" :srcset="media('hoboken-skyline-640.webp') + ' 640w, ' + media('hoboken-skyline.webp') + ' 1280w'" sizes="(max-width: 760px) 92vw, (max-width: 1280px) 50vw, 600px" width="1280" height="853" alt="New York City's illuminated skyline reflected in the Hudson River, viewed from Hoboken." fetchpriority="high" decoding="async" />
-        <figcaption><span>Hoboken, NJ <span aria-hidden="true">/</span> Hudson River</span><span aria-hidden="true">After dark</span></figcaption>
-      </figure>
     </div>
   </header>
   <div class="hoboken-wrap hoboken-work">
