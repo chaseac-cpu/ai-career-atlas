@@ -8,11 +8,12 @@ import { withBase } from 'vitepress'
 
 # Selected work
 
-Two projects that show how I design an interface, build it, and check whether it works.
+Three projects that show how I design interfaces, build them, and document the decisions behind them.
 
 <nav class="case-project-nav" aria-label="Selected projects">
   <a href="#deep-white-brand-studio"><strong>Deep White Brand Studio</strong><span>Storefront, shopping flows, and interface state</span></a>
   <a :href="withBase('/career-atlas.html')"><strong>AI Career Atlas</strong><span>Research, information architecture, and filters</span></a>
+  <a :href="withBase('/campus-marketplace.html')"><strong>Campus Marketplace</strong><span>Team concept, seller workflow, and three design editions</span></a>
 </nav>
 
 ## Deep White Brand Studio

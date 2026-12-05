@@ -2,7 +2,7 @@ import { defineConfig } from 'vitepress'
 import { portfolioDev } from './portfolio-dev.mts'
 const atlasPages = ["job-research.md", "landscape.md", "learning-path.md", "portfolio.md", "sources.md", "opportunities/**", "roles/**"]
 const portfolioPages = new Set([
-  'index.md', 'work.md', 'career-atlas.md', 'about.md', 'resume.md', 'contact.md'
+  'index.md', 'work.md', 'career-atlas.md', 'campus-marketplace.md', 'about.md', 'resume.md', 'contact.md'
 ])
 
 export default defineConfig({
