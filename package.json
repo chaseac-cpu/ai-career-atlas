@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vitepress dev docs --host localhost",
     "docs:dev": "npm run dev --",
-    "docs:build": "vitepress build docs && node scripts/build-atlas.mjs && node scripts/check-portfolio.mjs",
+    "docs:build": "vitepress build docs && node scripts/build-atlas.mjs && node scripts/check-portfolio.mjs && node scripts/publish-portfolio.mjs",
     "docs:preview": "vitepress preview docs"
   },
   "devDependencies": {
