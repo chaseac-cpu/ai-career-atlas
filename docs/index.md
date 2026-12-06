@@ -30,7 +30,7 @@ const media = (file: string) => withBase('/project-media/' + file)
       <div class="hoboken-hero__copy">
         <p class="hoboken-kicker">Business information systems <span aria-hidden="true">/</span> NJIT</p>
         <h1>Chase <span>Carty</span></h1>
-        <p class="hoboken-hero__pitch">I connect business and technology to build tools people can actually use.</p>
+        <p class="hoboken-hero__pitch">I connect business and technology to build tools people can actually use. I’m looking for UI/UX and frontend internships.</p>
         <div class="portfolio-actions">
           <a class="portfolio-button portfolio-button--primary" href="#selected-work">View selected work <span aria-hidden="true">↓</span></a>
           <a class="portfolio-button" :href="resume">View Resume</a>
@@ -95,7 +95,7 @@ const media = (file: string) => withBase('/project-media/' + file)
       <div>
         <p class="hoboken-kicker">About &amp; contact</p>
         <h2 id="hoboken-outro-heading">Good design starts with a real problem.</h2>
-        <p>I study Business and Information Systems at NJIT and turn research into interfaces people can try. I’m looking for UI/UX and frontend internships.</p>
+        <p>I study Business and Information Systems at NJIT and turn research into interfaces people can try.</p>
       </div>
       <div class="portfolio-actions">
         <a class="portfolio-button portfolio-button--primary" :href="contact">Get in touch</a>
